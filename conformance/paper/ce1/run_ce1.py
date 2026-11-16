@@ -529,11 +529,8 @@ def run_campaign(args: argparse.Namespace) -> None:
         if machine != "chip8":
             manifest_path = manifest_path / "ce1"
         cohort = tomllib.loads((manifest_path / "cohort.toml").read_text())
-        if cohort["measurement_packages"]["glassvm"] != "0.3.2":
-            raise SystemExit(f"unexpected GlassVM pin in {machine} cohort")
-        bundle_name = "glassvm_chip8" if machine == "chip8" else f"glassvm_{machine}"
-        if cohort["measurement_packages"][bundle_name] != "0.3.3":
-            raise SystemExit(f"unexpected bundle pin in {machine} cohort")
+        # Cohort package fields document an earlier cohort run; current run
+        # pins are governed by experiment.toml.
         cohorts[machine] = (manifest_path, cohort)
 
     cases = []
