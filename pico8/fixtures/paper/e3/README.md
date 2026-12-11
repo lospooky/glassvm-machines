@@ -23,7 +23,8 @@ python3 pico8/fixtures/build_e3_cohort.py
 ```
 
 The 600-frame screening evidence and exact screening environment are linked
-from the cohort manifest to the GlassVM paper-publication records. The screen
+from the cohort manifest to records in the GlassVM repository's
+`glassvm_paper` branch. The screen
 is an eligibility check, not a performance measurement or representative
 sample of all PICO-8 programs. Dataset license markers are attributed to the
 pinned Fraser dataset; this record is not a separate per-author rights review.
